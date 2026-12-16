@@ -1,6 +1,6 @@
 # SPECTRS
 
-![Status](https://img.shields.io/badge/Status-v1.0.0-2E8B57?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Prototype-2E8B57?style=for-the-badge)
 ![Runtime](https://img.shields.io/badge/Runtime-Node.js-007EC6?style=for-the-badge)
 ![Domain](https://img.shields.io/badge/Domain-RF%20Awareness%20%7C%20Resilience%20%7C%20Tactical%20Systems-7057A3?style=for-the-badge)
 
@@ -20,11 +20,11 @@ The project explores a broader engineering question:
 
 SPECTRS is currently an experimental prototype. Its broader RF analysis, situational-awareness, and communications-resilience capabilities remain development objectives rather than completed or field-validated functionality.
 
-**Design philosophy:** SPECTRS distinguishes between device-reported telemetry, direct RF observation, and device-management functions. The current v1.0.0 implementation relies on active communication with a supported cellular gateway to retrieve its reported measurements. Future receiver-based components are intended to support direct RF observation where compatible hardware permits.
+**Design philosophy:** SPECTRS distinguishes between device-reported telemetry, direct RF observation, and device-management functions. The demonstrated implementation relies on active communication with a supported cellular gateway to retrieve its reported measurements. Future receiver-based components are intended to support direct RF observation where compatible hardware permits.
 
-## Current Implementation - v1.0.0
+## Demonstrated Capabilities
 
-The current release focuses on integration with a supported cellular gateway.
+The demonstrated implementation focuses on integration with a specific cellular gateway, using a device-specific interface to acquire and process telemetry.
 
 | Capability | Implementation |
 |---|---|
@@ -37,7 +37,7 @@ The current release focuses on integration with a supported cellular gateway.
 
 The implementation addresses practical constraints associated with closed-source hardware, including restricted interfaces, session lifecycle management, and device-specific stability behavior.
 
-The current release operates at the cellular gateway telemetry layer. It does not yet constitute a general-purpose SDR receiver, a complete RF spectrum analysis suite, or a field-validated tactical communications system.
+The demonstrated implementation operates at the cellular gateway telemetry layer. It does not yet constitute a general-purpose SDR receiver, a complete RF spectrum analysis suite, or a field-validated tactical communications system.
 
 ## System Architecture
 
@@ -82,7 +82,7 @@ flowchart TB
     K --> I
 ```
 
-*Conceptual architecture. Future modules and integrations shown here are planned unless explicitly listed as implemented below.*
+*Conceptual architecture illustrating the current integration foundation and intended future extensions. Components and integrations not listed under Demonstrated Capabilities represent planned development.*
 
 ### Architectural principles
 
@@ -127,7 +127,7 @@ The roadmap describes the intended development direction of SPECTRS. Planned mod
 - Handle device authentication, session management, and availability transitions.
 - Present collected measurements through a centralized dashboard.
 
-**Status:** Implemented in v1.0.0.
+**Status:** Demonstrated on specific hardware.
 
 ### Phase II - Observability & Offline Analysis
 
@@ -178,36 +178,11 @@ Communications fallback and radio-management capabilities depend on compatible h
 - **Telemetry:** Cellular signal measurements and normalized metadata
 - **Future extensions:** SDR interfaces, offline datasets, geographic analysis, and additional communications adapters
 
-## Getting Started
+## Public Repository Scope
 
-### Prerequisites
+This repository provides an overview of the SPECTRS architecture, demonstrated capabilities, engineering considerations, and planned development.
 
-- Node.js and npm
-- A compatible cellular gateway accessible on the local network
-- The dependencies specified in the repository's package manifests
-
-### Installation
-
-```bash
-git clone https://github.com/dw-dev77/SPECTRS.git
-cd SPECTRS
-npm install
-```
-Create a local `.env` file using the configuration supported by your installation.
-
-Example configuration:
-
-```dotenv
-MODEM_IP=192.168.0.1
-MODEM_PASSWORD=replace_with_your_device_password
-PORT=4000
-```
-
-Start the backend:
-
-```bash
-node server.cjs
-```
+Hardware-specific integration details, device identification, and implementation dependencies are intentionally not included. The published material is therefore not intended to provide a reproducible installation or deployment procedure.
 
 ## Security & Deployment Considerations
 
@@ -222,8 +197,9 @@ SPECTRS is an experimental project and is not currently presented as a hardened 
 
 ## Project Status
 
-**Version:** 1.0.0  
+**Development milestone:** Initial prototype
 **Maturity:** Experimental prototype  
+**Implementation status:** Demonstrated on specific hardware  
 **Current focus:** Cellular telemetry and closed-hardware integration  
 **Long-term direction:** RF awareness, communications resilience, and modular systems integration
 
