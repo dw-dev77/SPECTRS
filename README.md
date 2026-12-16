@@ -1,8 +1,8 @@
 # SPECTRS
 
-![Status](https://img.shields.io/badge/Status-v1.0.0-emerald)
-![Runtime](https://img.shields.io/badge/Runtime-Node.js-blue)
-![Domain](https://img.shields.io/badge/Domain-RF%20Awareness%20%7C%20Resilience%20%7C%20Tactical%20Systems-purple)
+![Status](https://img.shields.io/badge/Status-v1.0.0-2E8B57?style=for-the-badge)
+![Runtime](https://img.shields.io/badge/Runtime-Node.js-007EC6?style=for-the-badge)
+![Domain](https://img.shields.io/badge/Domain-RF%20Awareness%20%7C%20Resilience%20%7C%20Tactical%20Systems-7057A3?style=for-the-badge)
 
 ![SPECTRS](screenshots/SPECTRS.jpg)
 
