@@ -22,7 +22,7 @@ SPECTRS is currently an experimental prototype. Its broader RF analysis, situati
 
 **Design philosophy:** SPECTRS distinguishes between device-reported telemetry, direct RF observation, and device-management functions. The current v1.0.0 implementation relies on active communication with a supported cellular gateway to retrieve its reported measurements. Future receiver-based components are intended to support direct RF observation where compatible hardware permits.
 
-## Current Implementation — v1.0.0
+## Current Implementation - v1.0.0
 
 The current release focuses on integration with a supported cellular gateway.
 
@@ -118,7 +118,7 @@ This separation provides a foundation for consistent error handling, observabili
 
 The roadmap describes the intended development direction of SPECTRS. Planned modules and capabilities are not claims of completed functionality.
 
-### Phase I — Cellular Telemetry
+### Phase I - Cellular Telemetry
 
 **Objective:** Establish a stable hardware-integration and telemetry foundation.
 
@@ -129,7 +129,7 @@ The roadmap describes the intended development direction of SPECTRS. Planned mod
 
 **Status:** Implemented in v1.0.0.
 
-### Phase II — Observability & Offline Analysis
+### Phase II - Observability & Offline Analysis
 
 **Objective:** Improve monitoring, historical context, and independent analysis capabilities.
 
@@ -141,7 +141,7 @@ The roadmap describes the intended development direction of SPECTRS. Planned mod
 | **Offline Reference Data** | Support locally available reference datasets and reproducible analysis workflows. |
 | **System Observability** | Improve state transitions, error reporting, and recovery behavior. |
 
-### Phase III — SDR & RF Analysis
+### Phase III - SDR & RF Analysis
 
 **Objective:** Expand beyond modem-reported telemetry toward direct RF acquisition and analysis.
 
@@ -152,7 +152,7 @@ The roadmap describes the intended development direction of SPECTRS. Planned mod
 | **RF Activity Monitoring** | Investigate observable RF activity and measurement characteristics using compatible receivers. |
 | **Measurement Validation** | Evaluate measurement quality, hardware compatibility, and analysis limitations. |
 
-### Phase IV — Resilience & Operational Integration
+### Phase IV - Resilience & Operational Integration
 
 **Objective:** Explore additional connectivity options and system behavior under degraded operating conditions.
 
